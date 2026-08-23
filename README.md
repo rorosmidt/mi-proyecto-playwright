@@ -1,7 +1,7 @@
 # Hola, soy Rocio Smidt
 
-## QA Automation Engineer
+## QA Manual & Automation Engineer
 
-- 🎯 Especializado en Playwright + TypeScript
+- 🎯 Especializandome en Playwright + TypeScript
 - 🧪 API Testing + Web Testing
 - 📊 Integración continua con GitHub Actions
